@@ -47,7 +47,7 @@ pub struct OrderPayRequestEvent {
 pub struct DeliveryOrderRequestEvent {
     pub order_id: i32,
     pub order_type: String,
-    pub delivery_address: Value,
+    pub delivery_address: Option<Value>,
 }
 
 #[derive(Serialize, Deserialize, Debug)]
